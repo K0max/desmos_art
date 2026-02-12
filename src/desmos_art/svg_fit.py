@@ -20,7 +20,7 @@ import json
 import svgpathtools
 from svgpathtools import Path, Line, CubicBezier, QuadraticBezier
 
-from bezier import bezier_to_desmos_formula # type: ignore
+from bezier import bezier_to_desmos_formula  # type: ignore
 
 
 def _sample_bbox(
@@ -128,6 +128,7 @@ def _paths_to_desmos_expressions(paths):
                         "min": str(data["t_min"]),
                         "max": str(data["t_max"]),
                     },
+                    "lineWidth": 2,
                 }
             )
     return expressions

@@ -34,7 +34,7 @@ Visit [website](https://convertio.co/) or use command line tool `vtracer`(not re
 - Run the main CLI tool:
 
   ```bash
-  uv run src/desmos_art/cli.py --input data/luluka_skeleton.svg --output output.js
+  uv run src/desmos_art/cli.py --input data/luluka_banana_skeleton.svg --output output.js
   ```
 
 - This will generate `output.js` containing Desmos expressions that can be injected into the Desmos graphing calculator.
